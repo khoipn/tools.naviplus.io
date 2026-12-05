@@ -2502,7 +2502,7 @@
     syncUrl(currentLang);
     var _sl = SITE_LANG_MAP[currentLang] || '';
     var _mb = _sl ? 'https://naviplus.io/' + _sl : 'https://naviplus.io';
-    var _hb = _sl ? 'https://help.naviplus.io/' + _sl : 'https://help.naviplus.io';
+    var _hb = _sl === 'vi' ? 'https://docs.naviplus.io/vi' : 'https://docs.naviplus.io';
     document.querySelectorAll('[data-np-main]').forEach(function(el) {
       el.href = _mb + el.getAttribute('data-np-main');
     });
