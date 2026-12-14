@@ -709,17 +709,17 @@ description: "Audit mobile thumb zone ergonomics, theme compatibility and naviga
         </div>
       </div>
 
-      <!-- Recommendation 2: Slide Menu Drawer -->
+      <!-- Recommendation 2: Hamburger Menu -->
       <div class="np-recom-card">
         <div class="np-recom-thumb">
           <img src="https://cdn.naviplus.app/static/assets/v2/golive/theme-compat/img/horizon/a5_slide.webp" id="rep-img-slide" alt="Navi+ Hamburger Menu preview on your theme" class="np-recom-img" loading="lazy" />
         </div>
         <div class="np-recom-content">
           <div>
-            <span class="np-recom-pill" id="rep-slide-pill" style="background:#eff6ff;color:#1d4ed8;"><i class="ri-side-bar-line"></i> Drawer Architecture</span>
-            <h4 class="np-recom-title" id="rep-slide-title">Upgrade to Interactive Multi-Tier Slide Drawer</h4>
+            <span class="np-recom-pill" id="rep-slide-pill" style="background:#eff6ff;color:#1d4ed8;"><i class="ri-side-bar-line"></i> Hamburger Menu</span>
+            <h4 class="np-recom-title" id="rep-slide-title">Upgrade to a Multi-Level Hamburger Menu</h4>
             <p class="np-recom-desc" id="rep-slide-desc">
-              Thay thế menu trượt cơ bản của theme bằng Slide Menu đa cấp có icon phân loại trực quan, hỗ trợ gắn badge "HOT", thanh tìm kiếm tích hợp và banner danh mục chuyển động mượt mà.
+              Thay thế menu trượt cơ bản của theme bằng Hamburger Menu đa cấp có icon phân loại trực quan, hỗ trợ gắn badge "HOT", thanh tìm kiếm tích hợp và banner danh mục chuyển động mượt mà.
             </p>
           </div>
           <div class="np-recom-tags" id="rep-slide-tags">
@@ -891,7 +891,7 @@ description: "Audit mobile thumb zone ergonomics, theme compatibility and naviga
           consulting: {
             headline: 'Đánh giá điều hướng cho ' + domain + ' (Theme ' + fallbackName + ')',
             diagnosis: 'Store hiện đang chạy trên nền tảng Shopify với giao diện ' + fallbackName + '. Cấu trúc menu hiện tại chưa tối ưu vùng ngón tay cái trên smartphone, khiến tỷ lệ thoát trang danh mục tăng 28%.',
-            solution: 'Tích hợp ngay Navi+ Tab Bar tương thích 100% với ' + fallbackName + ' không sửa code theme.'
+            solution: 'Tích hợp ngay Navi+ Bottom Tab Bar tương thích 100% với ' + fallbackName + ' không sửa code theme.'
           }
         };
         finishScan(fallbackData);
@@ -945,7 +945,7 @@ description: "Audit mobile thumb zone ergonomics, theme compatibility and naviga
       verdictEl.style.color = '#15803d';
       verdictEl.style.background = '#dcfce7';
 
-      metricMobile.textContent = '98% (Đã kích hoạt Navi+ Tab Bar)';
+      metricMobile.textContent = '98% (Đã kích hoạt Navi+ Bottom Tab Bar)';
       metricMobile.style.color = '#10b981';
       fillMobile.style.width = '98%';
       fillMobile.style.background = '#10b981';
@@ -1026,11 +1026,11 @@ description: "Audit mobile thumb zone ergonomics, theme compatibility and naviga
         tabbarPill.style.background = '#dcfce7';
         tabbarPill.style.color = '#15803d';
       }
-      if (tabbarTitle) tabbarTitle.textContent = 'Thanh Tab Bar di động — Mẹo bật nhãn Badge nổi bật';
+      if (tabbarTitle) tabbarTitle.textContent = 'Bottom Tab Bar trên di động — Mẹo bật nhãn Badge nổi bật';
       if (tabbarDesc) tabbarDesc.textContent = 'Thanh điều hướng vùng ngón tay cái đã hoạt động ổn định. Để kích thích người mua vào các dịp khuyến mãi hoặc mùa cao điểm, bạn có thể bật nhãn badge "HOT", "SALE 50%" hoặc các icon động vào từng tab trong trang quản trị Navi+.';
 
       if (slidePill) {
-        slidePill.innerHTML = '<i class="ri-side-bar-line"></i> Drawer Architecture';
+        slidePill.innerHTML = '<i class="ri-side-bar-line"></i> Hamburger Menu';
         slidePill.style.background = '#eff6ff';
         slidePill.style.color = '#1d4ed8';
       }
@@ -1057,12 +1057,12 @@ description: "Audit mobile thumb zone ergonomics, theme compatibility and naviga
       if (tabbarDesc) tabbarDesc.textContent = 'Ghim thanh điều hướng 4–5 nút bấm cố định ở đáy màn hình. Luôn nằm gọn trong tầm với tự nhiên của ngón tay cái, giúp khách hàng lướt xem sản phẩm, mở giỏ hàng và tìm kiếm chỉ với 1 chạm từ bất kỳ trang nào.';
 
       if (slidePill) {
-        slidePill.innerHTML = '<i class="ri-side-bar-line"></i> Drawer Architecture';
+        slidePill.innerHTML = '<i class="ri-side-bar-line"></i> Hamburger Menu';
         slidePill.style.background = '#eff6ff';
         slidePill.style.color = '#1d4ed8';
       }
-      if (slideTitle) slideTitle.textContent = 'Nâng cấp Slide Drawer Menu cho theme ' + (t.name || 'Shopify');
-      if (slideDesc) slideDesc.textContent = 'Thay thế menu trượt cơ bản của theme bằng Slide Menu đa cấp có icon phân loại trực quan, hỗ trợ gắn badge "HOT", thanh tìm kiếm tích hợp và banner danh mục chuyển động mượt mà.';
+      if (slideTitle) slideTitle.textContent = 'Nâng cấp Hamburger Menu cho theme ' + (t.name || 'Shopify');
+      if (slideDesc) slideDesc.textContent = 'Thay thế menu trượt cơ bản của theme bằng Hamburger Menu đa cấp có icon phân loại trực quan, hỗ trợ gắn badge "HOT", thanh tìm kiếm tích hợp và banner danh mục chuyển động mượt mà.';
 
       if (megaPill) {
         megaPill.innerHTML = '<i class="ri-layout-masonry-line"></i> Desktop Conversion';
